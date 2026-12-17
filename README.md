@@ -4,6 +4,8 @@ Enter one flexible machine (power, run time, allowed hours). The page loads the 
 for tomorrow and finds the cheapest hours to run it. It shows the saving against the usual start time and writes a
 short note the shift lead can approve.
 
+**Live:** https://rizm-cheap-hours.vercel.app
+
 Built in about 30 minutes with Claude Code, for the RIZM Product Engineer application.
 
 ## How it works
